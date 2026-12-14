@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Blue ring that fades along its length and spins (loading spinner). -->
+<rotate xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fromDegrees="0" android:toDegrees="360" android:pivotX="50%" android:pivotY="50%">
+    <shape android:shape="ring" android:innerRadiusRatio="2.4" android:thicknessRatio="12" android:useLevel="false">
+        <gradient android:type="sweep" android:useLevel="false"
+            android:startColor="#00006BFF" android:centerColor="#0057F5" android:endColor="#12A8FF" />
+    </shape>
+</rotate>
